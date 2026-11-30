@@ -69,6 +69,7 @@
     - Prompt injection. Data that reads like instructions.
     - Sandboxing. What a sandbox is, how it differs from approving each step, and what we recommend.
     - Your data. Unpublished, personal and partner data. What is sent to the model provider.
+    - Alternatives. European and open-source models and agents, how you can use them, and what it takes to run them yourself.
 
 - time: "14:15–14:35"
   label: Hands-on 2
@@ -92,7 +93,7 @@
     - Agents in research, with integrity. Disclosure, authorship, journal and funder rules, and confidentiality in peer review.
 
 - time: "15:20–15:40"
-  title: Coffee break
+  title: Break
   kind: break
 
 - time: "15:40–16:30"
