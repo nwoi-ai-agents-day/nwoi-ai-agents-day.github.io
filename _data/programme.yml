@@ -97,20 +97,19 @@
   kind: break
 
 - time: "15:40–16:30"
-  label: Discussion
+  label: Panel
   title: Agents in your research
   kind: discussion
-  format: Open discussion, live demos
+  format: Panel discussion, Q&A
   items:
-    - An open discussion, led by the presenter.
-    - text: "Three questions to the room. A show of hands for each, then open discussion."
+    - A panel with Sander Bohte, Marten van Dijk and Steven Pemberton.
+    - text: "Questions for the panel and the room."
       sub:
         - Where would an agent help in your work?
         - Where would it be risky?
         - What rule would you set for your group?
-    - AI in peer review, in writing papers and in grant proposals.
-    - The presenter runs one or two tasks from participants live on the screen. Data from participants only goes on screen if it is public.
-    - Open Q&A.
+        - AI in peer review, in writing papers and in grant proposals.
+    - Open Q&A with the audience.
     - Feedback form and thanks.
 
 - time: "16:30"
