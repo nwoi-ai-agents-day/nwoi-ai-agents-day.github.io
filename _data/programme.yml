@@ -24,10 +24,12 @@
   kind: part
   format: Lecture and live demo
   items:
-    - From chatbot to agent, with a live demo. Demo task TBD.
+    - Before we start. What the tools may be used for at your institute, and which data you can use with them. Your privacy settings.
+    - From chatbot to agent, with a live demo. Even the web chat apps now work as agents.
     - What a language model is. Why it can sound sure when it is wrong.
     - The agent loop. The agent reads, acts and looks at the result. The context window is its working memory.
-    - Where it runs, what it costs and where your data goes. Which tool to start with.
+    - Where it runs, what it costs and which app to start with.
+    - Alternatives. European and open-source models and agents, how you can use them, and what it takes to run them yourself.
 
 - time: "11:00–11:20"
   label: Hands-on 1
@@ -69,7 +71,6 @@
     - Prompt injection. Data that reads like instructions.
     - Sandboxing. What a sandbox is, how it differs from approving each step, and what we recommend.
     - Your data. Unpublished, personal and partner data. What is sent to the model provider.
-    - Alternatives. European and open-source models and agents, how you can use them, and what it takes to run them yourself.
 
 - time: "14:15–14:35"
   label: Hands-on 2
