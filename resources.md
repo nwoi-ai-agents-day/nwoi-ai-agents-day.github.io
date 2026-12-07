@@ -57,6 +57,18 @@ computer science.
 
 See [Before you come]({{ '/setup/' | relative_url }}) for how to install one.
 
+## Agent Skills to try
+
+The published skills from Part 3. Skim a skill before you add it to your agent.
+
+- Jane Street, [*socratic-tutor*](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor). A strict tutor that teaches by asking questions. Add it, then say "teach me" and a topic. In a plain chatbot, paste its `SKILL.md` into the chat.
+- Anthropic, [*anthropics/skills*](https://github.com/anthropics/skills). About 20 skills, including skill-creator, docx and pdf.
+- Orchestra Research, [*AI-Research-SKILLs*](https://github.com/Orchestra-Research/AI-Research-SKILLs). About 98 skills for AI research, such as paper writing and academic plotting.
+- K-Dense AI, [*scientific-agent-skills*](https://github.com/K-Dense-AI/scientific-agent-skills). About 177 skills for science, such as literature review and statistical analysis.
+- Jesse Vincent, [*superpowers*](https://github.com/obra/superpowers). About 15 skills for software work, such as brainstorming and systematic debugging.
+
+Counts are approximate, as of December 2026.
+
 ## Try it yourself
 
 - [Tiktokenizer](https://tiktokenizer.vercel.app/) shows how text is split
