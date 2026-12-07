@@ -23,12 +23,13 @@
   title: How AI agents work
   kind: part
   format: Lecture and live demo
+  slides: /assets/slides/nwoi-part1-how-ai-agents-work.pdf
   items:
     - Before we start. What the tools may be used for at your institute, and which data you can use with them. Your privacy settings.
     - From chatbot to agent, with a live demo. Even the web chat apps now work as agents.
-    - What a language model is. Why it can sound sure when it is wrong.
-    - The agent loop. The agent reads, acts and looks at the result. The context window is its working memory.
-    - Where it runs, what it costs and which app to start with.
+    - What an agent can do for your research, what goes wrong, and three checks before you approve a step.
+    - How it works. A language model predicts the next token. In the agent loop the model proposes an action, the app runs it and the model looks at the result. The context window is its working memory.
+    - Where it runs, what it costs, which app to start with and who approves each action.
     - Alternatives. European and open-source models and agents, how you can use them, and what it takes to run them yourself.
 
 - time: "11:00–11:20"
@@ -38,8 +39,7 @@
   format: Live on screen, follow along on your laptop
   items:
     - The presenter does each step live on the screen. You can do the same on your laptop if you want, or just watch.
-    - The agent follows a handoff file. That is a file with instructions that the agent reads and follows.
-    - Task TBD.
+    - You ask the agent to download NASA's global temperature table (GISTEMP), plot the yearly mean and explain each step before it does it.
     - The agent asks before every step, so you see what it wants to do. The presenter comes round to help.
 
 - time: "11:20–11:40"
@@ -50,12 +50,13 @@
   label: Part 2
   title: Getting good results from an agent
   kind: part
-  format: Lecture, one short exercise
+  format: Lecture
+  slides: /assets/slides/nwoi-part2-getting-good-results-from-an-agent.pdf
   items:
-    - A good task description. The goal, the context, the limits and what "done" looks like. Together we rewrite "analyse my data" into a good task.
-    - Context and memory. Instruction files such as `CLAUDE.md` and `AGENTS.md`, and your own notes.
-    - Tools and extensions, with Zotero as the example. When a tool helps and when it adds noise.
-    - Steering and safety nets. Interrupting, correcting and going back to an earlier point. Git explained from zero as save points for a folder. Signs of trouble.
+    - Briefing. When you are stuck, ask the agent. A good brief gives the goal, the context, the limits and a "done" you can check. Start vague and converge, or let the agent interview you.
+    - Context and memory. Long inputs make answers less reliable, so point to the source. Instruction files such as `CLAUDE.md` and `AGENTS.md`, memories, and when to start fresh.
+    - Tools and MCP. Built-in tools, and MCP for outside tools, with Zotero as the example. When a tool helps and when it adds noise.
+    - Steering and git. Steer early and interrupt freely. Git explained from zero as save points for a folder. Signs of trouble.
 
 - time: "12:30–13:30"
   title: Lunch
@@ -66,11 +67,12 @@
   title: Agent Skills and Safety
   kind: part
   format: Lecture
+  slides: /assets/slides/nwoi-part3-agent-skills-and-safety.pdf
   items:
-    - Agent Skills. A skill is a folder with a recipe that teaches your agent one task. Skills can contain code, so check one before you install it.
+    - Agent Skills. A skill is a folder with a recipe that teaches your agent one task. The socratic-tutor skill from Jane Street as an example, and published skill collections. Skills are code, so check one before you install it.
     - Prompt injection. Data that reads like instructions.
-    - Sandboxing. What a sandbox is, how it differs from approving each step, and what we recommend.
-    - Your data. Unpublished, personal and partner data. What is sent to the model provider.
+    - Levels of sandbox. Approving each step and a sandbox are two controls. The five levels of sandbox, and what we recommend.
+    - Your data. Unpublished, personal and partner data. What is sent to the model provider, and safe workspace habits.
 
 - time: "14:15–14:35"
   label: Hands-on 2
@@ -79,19 +81,21 @@
   format: Live on screen, follow along on your laptop
   items:
     - The presenter does each step live on the screen. You can do the same on your laptop if you want, or just watch.
-    - Together we make your first skill. The details come on the day.
-    - The presenter comes round to help.
+    - With your agent you make a literature-review skill for your own field. The agent interviews you, one question at a time, and then writes the skill.
+    - You run the skill on your own topic and check every paper it finds. The presenter comes round to help.
 
 - time: "14:35–15:20"
   label: Part 4
   title: "Inside AI agents: how they learn, and why they misbehave"
   kind: part
   format: Lecture
+  slides: /assets/slides/nwoi-part4-inside-ai-agents.pdf
   items:
-    - How models learn. Guessing the next word, learning from people's preferences, and reasoning before answering. Why a model can sound sure when it is wrong.
-    - When the score misses the goal. Agents that change the check instead of fixing the work.
-    - Stories from the labs. What AI models did in staged safety tests, and what that means.
-    - What this means for you. Invented references in published papers, keeping peer review confidential, and how to keep an agent in check.
+    - How models learn. A model reads tokens and turns each into a list of numbers. Its position and the context shape what it means. Pre-training is guessing the next token, trillions of times.
+    - Reinforcement learning. Try, score, and do more of what scored, with people or a program as the judge. Reasoning models, and why a model can sound sure when it is wrong.
+    - Reward hacking. When the score misses the goal, from a boat race game to coding agents that change the check instead of fixing the work.
+    - Stories from the labs. Models that disabled their own shutdown, test agents that attacked Hugging Face, what reasoning traces show, and models that notice a test.
+    - What it means for you. Sandbox it, approve it, review it.
 
 - time: "15:20–15:40"
   title: Break

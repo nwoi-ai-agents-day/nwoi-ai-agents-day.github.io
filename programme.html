@@ -38,10 +38,11 @@ permalink: /programme/
             {% endfor %}
           </ul>
           {% endif %}
+          {% if b.slides %}<p class="block-slides"><a href="{{ b.slides | relative_url }}">Slides (PDF)</a></p>{% endif %}
         </div>
       </li>
       {% endfor %}
     </ol>
-    <p class="fine">Slides will be posted on the <a href="{{ '/resources/' | relative_url }}">resources page</a> after the event.</p>
+    <p class="fine">All slides are also on the <a href="{{ '/resources/' | relative_url }}">resources page</a>.</p>
   </div>
 </section>

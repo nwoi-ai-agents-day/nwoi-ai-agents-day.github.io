@@ -6,9 +6,14 @@ lead: Readings, slides and tools that go with the day.
 permalink: /resources/
 ---
 
-## Materials
+## Slides
 
-Slides will be posted here after the event.
+The slides of the four lectures, as shown on 7 December 2026.
+
+- [Part 1. How AI agents work (PDF)]({{ '/assets/slides/nwoi-part1-how-ai-agents-work.pdf' | relative_url }})
+- [Part 2. Getting good results from an agent (PDF)]({{ '/assets/slides/nwoi-part2-getting-good-results-from-an-agent.pdf' | relative_url }})
+- [Part 3. Agent Skills and Safety (PDF)]({{ '/assets/slides/nwoi-part3-agent-skills-and-safety.pdf' | relative_url }})
+- [Part 4. Inside AI agents: how they learn, and why they misbehave (PDF)]({{ '/assets/slides/nwoi-part4-inside-ai-agents.pdf' | relative_url }})
 
 ## Slides from the CWI course
 
@@ -41,8 +46,9 @@ computer science.
 
 ### Inside AI agents
 
-- Becker et al. (METR), [*Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*](https://arxiv.org/abs/2507.09089) (2025).
-- Dell'Acqua et al., [*Navigating the Jagged Technological Frontier*](https://doi.org/10.2139/ssrn.4573321) (2023). Harvard Business School Working Paper 24-013.
+- Jack Clark and Dario Amodei (OpenAI), [*Faulty Reward Functions in the Wild*](https://openai.com/index/faulty-reward-functions/) (2016). The boat race game CoastRunners.
+- OpenAI, [*Detecting Misbehavior in Frontier Reasoning Models*](https://openai.com/index/chain-of-thought-monitoring/) (2025). What reasoning traces show during training.
+- Jeffrey Ladish, Jeremy Schlatter and Benjamin Weinstein-Raun (Palisade Research), [*Shutdown Resistance in Reasoning Models*](https://palisaderesearch.org/research/shutdown-resistance) (2025).
 
 ## Agent tools
 
