@@ -15,6 +15,10 @@ The slides of the four lectures, as shown on 7 December 2026.
 - [Part 3. Agent Skills and Safety (PDF)]({{ '/assets/slides/nwoi-part3-agent-skills-and-safety.pdf' | relative_url }})
 - [Part 4. Inside AI agents: how they learn, and why they misbehave (PDF)]({{ '/assets/slides/nwoi-part4-inside-ai-agents.pdf' | relative_url }})
 
+## Keynote
+
+- Steven Pemberton (CWI), [*Vibe coding: The Midas Touch*](https://homepages.cwi.nl/~steven/Talks/2026/12-03-amsterdam/) (December 2026). Slides of his keynote talk.
+
 ## Slides from the CWI course
 
 The day is based on the first three sessions of the CWI course
